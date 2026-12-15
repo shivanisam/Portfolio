@@ -17,6 +17,7 @@ body {
   min-height: 100vh;
   color: var(--ink);
   background: var(--page);
+  font-size: 16px;
   font-family: "IBM Plex Mono", monospace;
   transition: background .25s, color .25s;
 }
@@ -287,12 +288,12 @@ body.dark .nav-button { color: var(--muted); }
   font-weight: 700;
 }
 
-.about-box {
+.about-box { 
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 16px;
-  font-size: 12px;
-  line-height: 18px;
+  font-size: 14px;
+  line-height: 22px;
   box-shadow: 0 1px 2px rgba(0,0,0,.03);
 }
 
@@ -404,7 +405,7 @@ body.dark .nav-button { color: var(--muted); }
   transition: transform .2s ease;
 }
 
-.skill span { white-space: nowrap; font-size: 12px; }
+.skill span { white-space: nowrap; font-size: 13px; }
 .skill:hover { transform: scale(1.08); }
 
 .skill-logo {
@@ -433,29 +434,29 @@ body.dark .nav-button { color: var(--muted); }
 .company-mark { width: 58px; height: 58px; border: 1px solid var(--line); border-radius: 14px; display: grid; place-items: center; background: var(--card); padding: 8px; object-fit: contain; }
 .company-mark img { width: 42px; height: 42px; object-fit: contain; }
 .experience-title-line { display: flex; justify-content: space-between; gap: 12px; }
-.experience-item h3 { margin: 0; font-size: 16px; }
-.experience-date { color: var(--muted); font-size: 11px; white-space: nowrap; }
-.experience-item .company { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
-.experience-item ul { margin: 10px 0; padding-left: 18px; font-size: 11px; line-height: 18px; }
+.experience-item h3 { margin: 0; font-size: 18px; }
+.experience-date { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.experience-item .company { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.experience-item ul { margin: 10px 0; padding-left: 18px; font-size: 13px; line-height: 21px; }
 .experience-item li strong { color: var(--ink); font-weight: 700; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.tag { border: 1px solid var(--line); border-radius: 999px; background: var(--page); padding: 4px 8px; font-size: 10px; }
+.tag { border: 1px solid var(--line); border-radius: 999px; background: var(--page); padding: 4px 8px; font-size: 11px; }
 
 .achievement-list { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; }
 .achievement-list article { border: 1px solid var(--line); border-radius: 12px; padding: 16px; background: var(--card); }
 .achievement-heading { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 12px; align-items: center; }
 .achievement-mark { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 7px; }
 .achievement-mark img { width: 28px; height: 28px; object-fit: contain; }
-.achievement-list h3 { margin: 0 0 5px; font-size: 14px; }
-.achievement-list p { margin: 0; color: var(--muted); font-size: 11px; line-height: 18px; }
+.achievement-list h3 { margin: 0 0 5px; font-size: 16px; }
+.achievement-list p { margin: 0; color: var(--muted); font-size: 13px; line-height: 21px; }
 .achievement-techs { margin-top: 14px; }
-.achievement-tech-label { display: block; margin-bottom: 7px; color: var(--muted); font-size: 10px; }
+.achievement-tech-label { display: block; margin-bottom: 7px; color: var(--muted); font-size: 12px; }
 .achievement-tech-list { display: flex; flex-wrap: wrap; gap: 6px; }
-.achievement-tech { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); border-radius: 999px; background: var(--page); padding: 4px 8px; font-size: 10px; line-height: 16px; }
+.achievement-tech { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); border-radius: 999px; background: var(--page); padding: 4px 8px; font-size: 12px; line-height: 18px; }
 .achievement-tech img { width: 16px; height: 16px; object-fit: contain; }
 .achievement-techs .project-tech { display: inline-flex; }
 .achievement-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
-.achievement-links a { color: var(--ink); font-size: 10px; text-decoration: none; }
+.achievement-links a { color: var(--ink); font-size: 12px; text-decoration: none; }
 .achievement-links a:hover { color: var(--orange); }
 .achievement-links svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; vertical-align: middle; }
 .github-profile-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); padding: 10px 14px; color: var(--ink); text-decoration: none; }
@@ -470,16 +471,16 @@ body.dark .nav-button { color: var(--muted); }
 .project-visual { position: relative; height: 180px; overflow: hidden; border-bottom: 1px solid var(--line); background: var(--page); }
 .project-image { width: 100%; height: 100%; display: block; object-fit: cover; }
 .project-body { padding: 16px; }
-.project h3 { margin: 0 0 8px; font-size: 16px; }
-.project p { margin: 0 0 10px; color: var(--muted); font-size: 11px; line-height: 18px; }
+.project h3 { margin: 0 0 8px; font-size: 18px; }
+.project p { margin: 0 0 10px; color: var(--muted); font-size: 13px; line-height: 21px; }
 .project p strong { color: var(--ink); font-weight: 700; }
 .project-technologies { margin-top: 12px; }
 .project-technologies .achievement-tech-list { gap: 8px 10px; }
 .project-links { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
-.project-links a { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-size: 11px; }
+.project-links a { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-size: 13px; }
 .project-github { text-decoration: none; }
 .project-github:hover { color: var(--orange); }
-.project-tech { border: 0; border-radius: 999px; background: #fff0d8; padding: 6px 12px; color: var(--orange); font-family: "IBM Plex Mono", monospace; font-size: 11px; font-weight: 600; line-height: 16px; }
+.project-tech { border: 0; border-radius: 999px; background: #fff0d8; padding: 6px 12px; color: var(--orange); font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 600; line-height: 18px; }
 .experience-item .project-tech { border: 0; background: #fff0d8; padding: 6px 12px; color: var(--orange); }
 .project-github svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
 .project-links .project-demo { border-radius: 8px; background: var(--orange); padding: 7px 10px; color: #fff; font-weight: 600; text-decoration: none; }
@@ -501,10 +502,10 @@ a.contact-detail:hover { border-color: var(--orange); }
 .contact-icon { display: grid; flex: 0 0 44px; width: 44px; height: 44px; place-items: center; border-radius: 12px; background: color-mix(in srgb, var(--orange) 12%, var(--card)); color: var(--orange); }
 .contact-icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
 .contact-copy { display: grid; min-width: 0; gap: 4px; }
-.contact-label { color: var(--muted); font-size: 11px; }
+.contact-label { color: var(--muted); font-size: 12px; }
 .contact-copy strong { font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
 .contact-social { margin-top: 24px; }
-.contact-social > p { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+.contact-social > p { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
 .contact-social-links { display: flex; gap: 12px; }
 .contact-social-links a { display: grid; width: 44px; height: 44px; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--page); color: var(--muted); }
 .contact-social-links a:hover { border-color: var(--orange); color: var(--orange); }
@@ -518,7 +519,7 @@ a.contact-detail:hover { border-color: var(--orange); }
 #contact .contact-form textarea { min-height: 150px; }
 #contact .contact-form button { display: flex; width: 100%; align-items: center; justify-content: center; gap: 8px; justify-self: stretch; border-radius: 999px; padding: 13px 16px; font-size: 12px; }
 #contact .contact-form button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
-#contact .email-status { margin: 0; color: var(--ink); font-size: 12px; line-height: 1.6; }
+#contact .email-status { margin: 0; color: var(--ink); font-size: 13px; line-height: 1.6; }
 #contact .email-status[data-state="success"] { color: #16794a; }
 #contact .email-status[data-state="error"] { color: #b42318; }
 #contact .contact-form button:disabled { cursor: wait; opacity: .7; }
