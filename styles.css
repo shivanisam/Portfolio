@@ -427,8 +427,10 @@ body.dark .nav-button { color: var(--muted); }
   .skills-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
-.stack { display: grid; gap: 10px; }
-.experience-item { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.stack { position: relative; display: grid; gap: 0; padding-left: 32px; }
+.stack::before { content: ""; position: absolute; top: 18px; bottom: 18px; left: 8px; width: 2px; background: var(--orange); }
+.experience-item { position: relative; border-bottom: 1px solid var(--line); padding: 24px 0; }
+.experience-item::before { content: ""; position: absolute; top: 32px; left: -31px; width: 12px; height: 12px; border: 3px solid var(--orange); border-radius: 50%; background: var(--card); box-shadow: 0 0 0 3px var(--card); }
 .experience-item:last-child { border-bottom: 0; }
 .experience-heading { display: grid; grid-template-columns: 58px minmax(0,1fr); gap: 14px; align-items: center; }
 .company-mark { width: 58px; height: 58px; border: 1px solid var(--line); border-radius: 14px; display: grid; place-items: center; background: var(--card); padding: 8px; object-fit: contain; }
